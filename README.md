@@ -1,3 +1,6 @@
+> THIS PROJECT IS ARCHIVED.
+> ## **Visit [Symptom-Diagnosis-Tool](https://github.com/prakgov/symptom-diagnosis-tool) for the monorepo compilation of the project.**
+
 # Overview
 - This repository serves as a Web Client for Symptom Checker application.
 - Web Client provides a user-friendly UI for users and is responsible for :
